@@ -11,10 +11,10 @@ import java.util.*
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
 
-private val directory = File(System.getProperty("user.home") + "/.whatsapp")
+private val directory = File(System.getProperty("user.home") + "/.whatsappanalyzer")
 
 fun initialize(): ChromeDriver {
-    System.setProperty("webdriver.chrome.driver", fromJar("${getPlatformFolder()}/chromedriver.${getPlatformExtension()}"))
+    System.setProperty("webdriver.chrome.driver", fromJar("${getPlatformFolder()}/chromedriver${getPlatformExtension()}"))
     Executors.newSingleThreadScheduledExecutor().scheduleAtFixedRate({}, 0, 1, TimeUnit.MINUTES)
     return ChromeDriver()
 }
@@ -38,12 +38,13 @@ private fun getPlatformFolder(): String {
     return when {
         os.contains("win") -> "win32"
         os.contains("nix") || os.contains("nux") || os.contains("aix") -> "linux64"
-        else -> "mac64"
+        os.contains("mac") -> "mac64"
+        else -> throw UnsupportedOperationException("$os is not a supported platform")
     }
 }
 
 private fun getPlatformExtension(): String =
-    if (System.getProperty("os.name").lowercase().contains("win")) "exe" else ""
+    if (System.getProperty("os.name").lowercase().contains("win")) ".exe" else ""
 
 fun String.indexesOf(input: String): List<Int> {
     val results = ArrayList<Int>()
