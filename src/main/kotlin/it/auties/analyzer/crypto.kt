@@ -1,11 +1,14 @@
 package it.auties.analyzer
 
+import it.auties.bytes.Bytes
 import it.auties.bytes.Bytes.ofBase64
 import it.auties.whatsapp.binary.Decoder
 import it.auties.whatsapp.binary.MessageWrapper
 import it.auties.whatsapp.crypto.AesGmc
-import org.openqa.selenium.devtools.v102.network.model.WebSocketFrameReceived
-import org.openqa.selenium.devtools.v102.network.model.WebSocketFrameSent
+import it.auties.whatsapp.model.request.Node
+import org.openqa.selenium.devtools.v107.network.model.WebSocketFrameReceived
+import org.openqa.selenium.devtools.v107.network.model.WebSocketFrameSent
+import kotlin.math.max
 
 private val decoder = Decoder()
 
@@ -33,25 +36,44 @@ private fun handleBinaryMessage(payload: String, request: Boolean) {
     }.getOrNull() ?: return
 
     val counter = if(request) whatsappKeys.writeIv.getAndIncrement() else whatsappKeys.readIv.getAndIncrement()
-    val node = ArrayList(whatsappKeys.keys).firstNotNullOfOrNull { key ->
-        message.decoded().firstNotNullOfOrNull { decoded ->
-            runCatching {
-                val plainText = AesGmc.cipher(counter, decoded.toByteArray(), key.toByteArray(), false);
-                val node = decoder.decode(plainText)
-                if(request) {
-                    onMessageSent(node)
-                }else {
-                    onMessageReceived(node)
-                }
-
-                node
-            }.getOrNull()
-        }
-    }
-
+    val node = whatsappKeys.keys.copy()
+        .firstNotNullOfOrNull { decodeNodeOrFallback(message, counter, it, request) }
     if (node != null) {
         return
     }
 
     println("Cannot decode node")
 }
+
+private fun decodeNodeOrFallback(
+    message: MessageWrapper,
+    counter: Long,
+    key: Bytes,
+    request: Boolean
+): Node? {
+    val result = tryDecodeNode(message, counter, key, request)
+    if (result != null) {
+        return result
+    }
+
+    // Try to rescue the message, there is obviously a better way, but it works and performs well enough
+    val lowerBound = max(counter - 10, 0)
+    val upperBound = counter + 10
+    return (lowerBound..upperBound)
+        .firstNotNullOfOrNull { tryDecodeNode(message, it, key, request) }
+}
+
+private fun tryDecodeNode(message: MessageWrapper, counter: Long, key: Bytes, request: Boolean): Node? =
+    message.decoded().firstNotNullOfOrNull { decoded -> decodeNode(counter, decoded, key, request) }
+
+private fun decodeNode(counter: Long, decoded: Bytes, key: Bytes, request: Boolean) = runCatching {
+    val plainText = AesGmc.cipher(counter, decoded.toByteArray(), key.toByteArray(), false)
+    val node = decoder.decode(plainText)
+    if (request) {
+        onMessageSent(node)
+    } else {
+        onMessageReceived(node)
+    }
+
+    node
+}.getOrNull()

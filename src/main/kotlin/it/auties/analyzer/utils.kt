@@ -10,8 +10,9 @@ import java.nio.file.StandardOpenOption
 import java.util.*
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
+import kotlin.collections.ArrayList
 
-private val directory = File(System.getProperty("user.home") + "/.whatsappanalyzer")
+private val directory = File(System.getProperty("user.home") + "/.whatsappwebanalyzer")
 
 fun initialize(): ChromeDriver {
     System.setProperty("webdriver.chrome.driver", fromJar("${getPlatformFolder()}/chromedriver${getPlatformExtension()}"))
@@ -60,3 +61,4 @@ fun String.indexesOf(input: String): List<Int> {
 fun List<Byte>.toBytes(): Bytes = Bytes.of(toByteArray())
 fun <T> Optional<T>.orThrow(): T = this.orElseThrow()
 fun <T> Optional<T>.orNull(): T? = this.orElse(null)
+fun <T> ArrayList<T>.copy() = ArrayList(this)

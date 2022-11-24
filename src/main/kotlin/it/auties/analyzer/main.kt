@@ -1,18 +1,17 @@
 package it.auties.analyzer
 
-import org.openqa.selenium.devtools.v102.debugger.Debugger
-import org.openqa.selenium.devtools.v102.network.Network
+import org.openqa.selenium.devtools.v107.debugger.Debugger
+import org.openqa.selenium.devtools.v107.network.Network
 import java.util.Optional.empty
 
 val whatsappKeys: Keys = Keys()
 
-fun main(args: Array<String>) {
+fun main(@Suppress("UNUSED_PARAMETER") args: Array<String>) {
     val driver = initialize()
     val tools = driver.devTools
     tools.createSession()
     tools.send(Debugger.enable(empty()))
     tools.send(Debugger.setBreakpointsActive(true))
-    tools.addListener(Network.requestWillBeSent(), { it})
     tools.addListener(Debugger.scriptParsed()) { onWhatsappScriptLoaded(tools, it, "\"AES-GCM\",!1") }
     tools.addListener(Debugger.paused()) { onBreakpointTriggered(tools, it) }
     tools.send(Network.enable(empty(), empty(), empty()))
