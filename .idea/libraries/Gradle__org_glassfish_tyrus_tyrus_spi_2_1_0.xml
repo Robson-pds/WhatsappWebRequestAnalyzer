@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.glassfish.tyrus:tyrus-spi:2.1.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.glassfish.tyrus" artifactId="tyrus-spi" version="2.1.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.glassfish.tyrus/tyrus-spi/2.1.0/3319890c1951f2b6a76250cdddd4d02649420c41/tyrus-spi-2.1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.glassfish.tyrus/tyrus-spi/2.1.0/ea1fe333123c83391751076917e83b93bda3ff0a/tyrus-spi-2.1.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

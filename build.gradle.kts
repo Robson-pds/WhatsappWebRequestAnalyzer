@@ -21,9 +21,11 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.auties00", "whatsappweb4j", "3.0-RC28")
-    implementation("org.seleniumhq.selenium", "selenium-java", "4.6.0")
-    implementation("org.seleniumhq.selenium", "selenium-devtools-v107", "4.6.0")
+    implementation("com.github.auties00", "whatsappweb4j", "3.1.3")
+    implementation("org.seleniumhq.selenium", "selenium-java", "4.8.2")
+    implementation("org.seleniumhq.selenium", "selenium-devtools-v111", "4.8.2")
+    implementation("io.github.bonigarcia", "webdrivermanager", "5.3.2")
+    implementation(kotlin("stdlib-jdk8"))
 }
 
 val fatJar = task("fatJar", type = Jar::class) {

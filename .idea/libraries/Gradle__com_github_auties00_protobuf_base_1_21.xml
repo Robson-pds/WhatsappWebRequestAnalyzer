@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: com.github.auties00:protobuf-base:1.21" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="com.github.auties00" artifactId="protobuf-base" version="1.21" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/com.github.auties00/protobuf-base/1.21/46eee3b96b615e9a142b1b32144abfb8cda36d72/protobuf-base-1.21.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/com.github.auties00/protobuf-base/1.21/428190cc6e55f2d51f3627566c9bc06b81f4d354/protobuf-base-1.21-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

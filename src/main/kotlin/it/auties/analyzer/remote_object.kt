@@ -1,12 +1,12 @@
 package it.auties.analyzer
 
 import org.openqa.selenium.devtools.DevTools
-import org.openqa.selenium.devtools.v107.debugger.model.CallFrame
-import org.openqa.selenium.devtools.v107.debugger.model.Scope
-import org.openqa.selenium.devtools.v107.runtime.Runtime
-import org.openqa.selenium.devtools.v107.runtime.model.PropertyDescriptor
-import org.openqa.selenium.devtools.v107.runtime.model.RemoteObject
-import org.openqa.selenium.devtools.v107.runtime.model.RemoteObjectId
+import org.openqa.selenium.devtools.v111.debugger.model.CallFrame
+import org.openqa.selenium.devtools.v111.debugger.model.Scope
+import org.openqa.selenium.devtools.v111.runtime.Runtime
+import org.openqa.selenium.devtools.v111.runtime.model.PropertyDescriptor
+import org.openqa.selenium.devtools.v111.runtime.model.RemoteObject
+import org.openqa.selenium.devtools.v111.runtime.model.RemoteObjectId
 import java.util.*
 
 fun getKeypairObjectId(frame: CallFrame): RemoteObjectId = frame.scopeChain

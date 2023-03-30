@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.glassfish.grizzly:grizzly-http:4.0.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.glassfish.grizzly" artifactId="grizzly-http" version="4.0.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.glassfish.grizzly/grizzly-http/4.0.0/14fd1473bdcabfc5249311bb87a86e3551f4063/grizzly-http-4.0.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.glassfish.grizzly/grizzly-http/4.0.0/d1b74dbb65695932cbbfba6cddecf349bfc3ac14/grizzly-http-4.0.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

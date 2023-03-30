@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: com.github.auties00:protobuf-serialization-base:1.21" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="com.github.auties00" artifactId="protobuf-serialization-base" version="1.21" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/com.github.auties00/protobuf-serialization-base/1.21/9d90f9b2a5a887dd47b894f6ea7e83ef7045b11b/protobuf-serialization-base-1.21.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/com.github.auties00/protobuf-serialization-base/1.21/c313d9c95e2dadf1f227029e7b61e2500417e545/protobuf-serialization-base-1.21-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

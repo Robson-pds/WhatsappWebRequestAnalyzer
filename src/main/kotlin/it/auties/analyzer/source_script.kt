@@ -1,10 +1,10 @@
 package it.auties.analyzer
 
 import org.openqa.selenium.devtools.DevTools
-import org.openqa.selenium.devtools.v107.debugger.Debugger
-import org.openqa.selenium.devtools.v107.debugger.model.Location
-import org.openqa.selenium.devtools.v107.debugger.model.Paused
-import org.openqa.selenium.devtools.v107.debugger.model.ScriptParsed
+import org.openqa.selenium.devtools.v111.debugger.Debugger
+import org.openqa.selenium.devtools.v111.debugger.model.Location
+import org.openqa.selenium.devtools.v111.debugger.model.Paused
+import org.openqa.selenium.devtools.v111.debugger.model.ScriptParsed
 import java.util.Optional.empty
 import java.util.Optional.of
 

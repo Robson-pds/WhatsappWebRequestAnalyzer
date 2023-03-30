@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: jakarta.websocket:jakarta.websocket-api:2.1.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="jakarta.websocket" artifactId="jakarta.websocket-api" version="2.1.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/jakarta.websocket/jakarta.websocket-api/2.1.0/9b2b5363ead21c4480e37ec15378583e11d3a823/jakarta.websocket-api-2.1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/jakarta.websocket/jakarta.websocket-api/2.1.0/c54a19862ae801e8857f84083d68b1df8eaf078c/jakarta.websocket-api-2.1.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

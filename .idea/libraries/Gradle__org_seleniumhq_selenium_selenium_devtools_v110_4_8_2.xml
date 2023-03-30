@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.seleniumhq.selenium:selenium-devtools-v110:4.8.2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.seleniumhq.selenium" artifactId="selenium-devtools-v110" version="4.8.2" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v110/4.8.2/dcc96d09b6cf97c6f7b320a2f539051ea1c76ced/selenium-devtools-v110-4.8.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-devtools-v110/4.8.2/1f818a93826c522dcf679a3e9da076f7727f4f67/selenium-devtools-v110-4.8.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

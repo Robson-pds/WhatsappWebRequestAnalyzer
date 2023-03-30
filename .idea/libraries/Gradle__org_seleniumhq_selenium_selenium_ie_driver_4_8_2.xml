@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.seleniumhq.selenium:selenium-ie-driver:4.8.2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.seleniumhq.selenium" artifactId="selenium-ie-driver" version="4.8.2" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-ie-driver/4.8.2/408920d4cb9aaa776f99fb1f785ae06d8a234be8/selenium-ie-driver-4.8.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-ie-driver/4.8.2/6a3436ce19d093794435b77f42446682ca57fcf/selenium-ie-driver-4.8.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

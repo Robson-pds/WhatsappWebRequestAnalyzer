@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: io.opentelemetry:opentelemetry-sdk-logs:1.24.0-alpha" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="io.opentelemetry" artifactId="opentelemetry-sdk-logs" version="1.24.0-alpha" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-logs/1.24.0-alpha/d87d1c8215d34df9e00cb2bbeb72559c8b8a791d/opentelemetry-sdk-logs-1.24.0-alpha.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/io.opentelemetry/opentelemetry-sdk-logs/1.24.0-alpha/2269eaf4f9e6c4e597a47f6a8bd18f75e601658d/opentelemetry-sdk-logs-1.24.0-alpha-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

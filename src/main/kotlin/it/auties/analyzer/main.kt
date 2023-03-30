@@ -1,7 +1,7 @@
 package it.auties.analyzer
 
-import org.openqa.selenium.devtools.v107.debugger.Debugger
-import org.openqa.selenium.devtools.v107.network.Network
+import org.openqa.selenium.devtools.v111.debugger.Debugger
+import org.openqa.selenium.devtools.v111.network.Network
 import java.util.Optional.empty
 
 val whatsappKeys: Keys = Keys()

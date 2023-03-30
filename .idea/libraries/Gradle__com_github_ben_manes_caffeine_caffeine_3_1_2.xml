@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: com.github.ben-manes.caffeine:caffeine:3.1.2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="com.github.ben-manes.caffeine" artifactId="caffeine" version="3.1.2" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/com.github.ben-manes.caffeine/caffeine/3.1.2/c79828183e8bfa014cf3287b1aa5200cba18091b/caffeine-3.1.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/com.github.ben-manes.caffeine/caffeine/3.1.2/8470238c0183491e3b5c893105ca88b716f74f6e/caffeine-3.1.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

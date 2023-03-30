@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: com.github.auties00:bytes:1.2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="com.github.auties00" artifactId="bytes" version="1.2" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/com.github.auties00/bytes/1.2/3d6d86ecd8886a94e92f84ec0b76aaae1d49eea1/bytes-1.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/com.github.auties00/bytes/1.2/6228fee75828bf796953c6c273d8089119cbbdf8/bytes-1.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

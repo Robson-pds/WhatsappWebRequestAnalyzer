@@ -6,11 +6,9 @@ import it.auties.whatsapp.binary.Decoder
 import it.auties.whatsapp.binary.MessageWrapper
 import it.auties.whatsapp.crypto.AesGmc
 import it.auties.whatsapp.model.request.Node
-import org.openqa.selenium.devtools.v107.network.model.WebSocketFrameReceived
-import org.openqa.selenium.devtools.v107.network.model.WebSocketFrameSent
+import org.openqa.selenium.devtools.v111.network.model.WebSocketFrameReceived
+import org.openqa.selenium.devtools.v111.network.model.WebSocketFrameSent
 import kotlin.math.max
-
-private val decoder = Decoder()
 
 fun handleReceivedMessage(msg: WebSocketFrameReceived) {
     val payload = msg.response.payloadData
@@ -67,8 +65,9 @@ private fun tryDecodeNode(message: MessageWrapper, counter: Long, key: Bytes, re
     message.decoded().firstNotNullOfOrNull { decoded -> decodeNode(counter, decoded, key, request) }
 
 private fun decodeNode(counter: Long, decoded: Bytes, key: Bytes, request: Boolean) = runCatching {
-    val plainText = AesGmc.cipher(counter, decoded.toByteArray(), key.toByteArray(), false)
-    val node = decoder.decode(plainText)
+    val plainText = AesGmc.decrypt(counter, decoded.toByteArray(), key.toByteArray())
+    val decoder = Decoder(singleByteTokens, doubleByteTokens)
+    val node = decoder.readNode(plainText)
     if (request) {
         onMessageSent(node)
     } else {

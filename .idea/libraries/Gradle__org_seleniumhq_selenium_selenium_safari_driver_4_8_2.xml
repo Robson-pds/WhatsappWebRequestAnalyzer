@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.seleniumhq.selenium:selenium-safari-driver:4.8.2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.seleniumhq.selenium" artifactId="selenium-safari-driver" version="4.8.2" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-safari-driver/4.8.2/4a660ae443c116e5e89510abd1fbccbf8bae3d41/selenium-safari-driver-4.8.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.seleniumhq.selenium/selenium-safari-driver/4.8.2/c25ba26ba748231c1f4440fa9d889d8a6de2ff10/selenium-safari-driver-4.8.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.glassfish.tyrus:tyrus-server:2.1.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.glassfish.tyrus" artifactId="tyrus-server" version="2.1.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.glassfish.tyrus/tyrus-server/2.1.0/eaa7b7dbbd2866954bd6a789eee71a26bbde18d/tyrus-server-2.1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.glassfish.tyrus/tyrus-server/2.1.0/cd96c0c317694bdfb060cfb039fc1dc4fb04867b/tyrus-server-2.1.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
